@@ -1,0 +1,1 @@
+this week created a git repo and uploaded [hello.sh][https://github.com/ovanpelt/CSI230/blob/master/hello.sh] to it
